@@ -1,0 +1,425 @@
+{% extends "base.html" %}
+
+{% block title %}
+Assessment Result
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="result-card bg-white">
+
+        <!-- Header -->
+
+        <div class="p-4 text-center
+        {% if color=='success' %}
+        bg-success
+        {% else %}
+        bg-danger
+        {% endif %}
+        text-white">
+
+            <h2 class="fw-bold">
+
+                Credit Assessment Report
+
+            </h2>
+
+            <p class="mb-0">
+
+                Loan Applicant Risk Summary
+
+            </p>
+
+        </div>
+
+        <!-- Body -->
+
+        <div class="p-5">
+
+            <div class="text-center mb-5">
+
+                <h5 class="text-muted">
+
+                    Applicant Status
+
+                </h5>
+
+                <h1 class="fw-bold
+                {% if color=='success' %}
+                text-success
+                {% else %}
+                text-danger
+                {% endif %}
+                ">
+
+                    {{ prediction }}
+
+                </h1>
+
+            </div>
+
+            <!-- Score -->
+
+         <div class="text-center mb-5">
+
+    <h5 class="mb-4">
+
+        Overall Risk Score
+
+    </h5>
+
+    <div class="risk-circle
+    {% if color=='success' %}
+    low-risk
+    {% else %}
+    high-risk
+    {% endif %}
+    ">
+
+        <div class="risk-inner">
+
+            <h1>
+
+                {{ probability }}%
+
+            </h1>
+
+            <small>
+
+                {% if color=='success' %}
+                LOW RISK
+                {% else %}
+                HIGH RISK
+                {% endif %}
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+            <!-- Progress -->
+
+            <!--div class="progress mb-5">
+
+                <div class="progress-bar
+                {% if color=='success' %}
+                bg-success
+                {% else %}
+                bg-danger
+                {% endif %}
+                "
+                role="progressbar"
+                style="width: {{ probability }}%;">
+
+                </div>
+
+            </div> -->
+
+            <!-- Recommendation -->
+             <!-- ================= Applicant Summary ================= -->
+
+<div class="row mt-5">
+
+    <div class="col-lg-12">
+
+        <div class="dashboard-card">
+
+            <div class="card-header">
+
+                <h4>
+
+                    <i class="bi bi-person-vcard-fill"></i>
+
+                    Applicant Summary
+
+                </h4>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="row text-center">
+
+                    <div class="col-md-4 mb-4">
+
+                        <h6 class="text-muted">
+
+                            Age
+
+                        </h6>
+
+                        <h3>
+
+                            {{ age }}
+
+                        </h3>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <h6 class="text-muted">
+
+                            Monthly Income
+
+                        </h6>
+
+                        <h3>
+
+                            ₹ {{ "{:,.0f}".format(income) }}
+
+                        </h3>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <h6 class="text-muted">
+
+                            Debt Ratio
+
+                        </h6>
+
+                        <h3>
+
+                            {{ "%.2f"|format(debt) }}
+
+                        </h3>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <h6 class="text-muted">
+
+                            Credit Utilization
+
+                        </h6>
+
+                        <h3>
+
+                            {{ "%.2f"|format(utilization) }}
+
+                        </h3>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <h6 class="text-muted">
+
+                            Open Loans
+
+                        </h6>
+
+                        <h3>
+
+                            {{ open_credit }}
+
+                        </h3>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <h6 class="text-muted">
+
+                            Dependents
+
+                        </h6>
+
+                        <h3>
+
+                            {{ dependents }}
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+           <div class="alert
+            {% if color=='success' %}
+            alert-success
+            {% else %}
+            alert-danger
+            {% endif %}
+            ">
+
+                <h5>
+
+                    Recommendation
+
+                </h5>
+
+                <p>
+
+                    {{ recommendation }}
+
+                </p>
+
+            </div> 
+
+            <!-- Summary Cards -->
+
+            <div class="row mt-5">
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 text-center h-100">
+
+                        <i class="bi bi-speedometer2 display-5 text-primary"></i>
+
+                        <h5 class="mt-3">
+
+                            Fast Analysis
+
+                        </h5>
+
+                        <small>
+
+                            Prediction generated instantly.
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 text-center h-100">
+
+                        <i class="bi bi-bar-chart-line display-5 text-primary"></i>
+
+                        <h5 class="mt-3">
+
+                            Probability Score
+
+                        </h5>
+
+                        <small>
+
+                            Based on historical financial behaviour.
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 text-center h-100">
+
+                        <i class="bi bi-shield-check display-5 text-primary"></i>
+
+                        <h5 class="mt-3">
+
+                            Decision Support
+
+                        </h5>
+
+                        <small>
+
+                            Assists loan approval decisions.
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="text-center mt-5">
+
+                <a href="/dashboard"
+                class="btn btn-primary btn-lg">
+
+                    New Assessment
+
+                </a>
+
+                <a href="/download_report"
+                class="btn btn-success btn-lg mx-2">
+
+                <i class="bi bi-file-earmark-pdf-fill"></i>
+
+                    Download PDF
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ================= SHAP ================= -->
+
+<div class="dashboard-card mt-5">
+
+    <div class="card-header">
+
+        <h4>
+
+            <i class="bi bi-lightbulb-fill"></i>
+
+            Top Factors Affecting Prediction
+
+        </h4>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="row">
+
+            {% for item in top_features %}
+
+            <div class="col-md-6 mb-3">
+
+                <div class="feature-box">
+
+                    <span class="feature-arrow">
+
+                        {{ item.direction }}
+
+                    </span>
+
+                    <strong>
+
+                        {{ item.feature }}
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

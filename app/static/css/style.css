@@ -1,0 +1,673 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    background:#F4F7FC;
+    color:#1F2937;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+    background:#0F172A !important;
+
+    padding:16px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:1.4rem;
+
+    letter-spacing:.5px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#60A5FA !important;
+
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero-section{
+
+    padding:90px 0;
+
+}
+
+.hero-section h1{
+
+    font-weight:700;
+
+    color:#0F172A;
+
+}
+
+.hero-section p{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+.hero-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:60px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.hero-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.btn-primary{
+
+    background:#2563EB;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px 28px;
+
+}
+
+.btn-primary:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* ===========================
+   STATS
+=========================== */
+
+.stats-section{
+
+    padding:70px 0;
+
+}
+
+.stat-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    padding:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card h2{
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features-section{
+
+    padding:80px 0;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+    height:100%;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.feature-icon{
+
+    font-size:50px;
+
+    color:#2563EB;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   TECH STACK
+=========================== */
+
+.tech-section{
+
+    padding:70px 0;
+
+}
+
+.tech-badge{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    background:white;
+
+    border-radius:25px;
+
+    margin:8px;
+
+    font-weight:500;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+}
+
+.dashboard-card .card-header{
+
+    background:#0F172A;
+
+    color:white;
+
+    padding:20px;
+
+}
+
+.dashboard-card h4{
+
+    margin:0;
+
+}
+
+.dashboard-card .card-body{
+
+    padding:30px;
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.form-control{
+
+    border-radius:12px;
+
+    border:1px solid #CBD5E1;
+
+    padding:12px;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 10px rgba(37,99,235,.2);
+
+}
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+   RESULT PAGE
+=========================== */
+
+.result-card{
+
+    max-width:750px;
+
+    margin:auto;
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.risk-score{
+
+    font-size:60px;
+
+    font-weight:700;
+
+}
+
+.progress{
+
+    height:25px;
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+   ALERT BOX
+=========================== */
+
+.alert{
+
+    border-radius:12px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:80px;
+
+    background:#0F172A;
+
+    color:white;
+
+    padding:35px 0;
+
+}
+
+/* ===========================
+   HOVER EFFECTS
+=========================== */
+
+.card{
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero-section{
+
+text-align:center;
+
+padding:50px 0;
+
+}
+
+.hero-card{
+
+margin-top:40px;
+
+}
+
+.dashboard-card{
+
+margin-bottom:20px;
+
+}
+
+}
+/* =========================
+Loading Button
+========================= */
+
+.spinner-border{
+
+margin-right:8px;
+
+}
+
+/* =========================
+Button Animation
+========================= */
+
+.btn{
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-2px);
+
+}
+
+/* =========================
+Card Animation
+========================= */
+
+.dashboard-card{
+
+animation:fadeUp .6s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/*==================================
+RISK CIRCLE
+==================================*/
+
+.risk-circle{
+
+width:260px;
+
+height:260px;
+
+margin:auto;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+position:relative;
+
+animation:zoomIn .8s;
+
+}
+
+.low-risk{
+
+background:conic-gradient(
+
+#22C55E 0deg,
+
+#22C55E 250deg,
+
+#E5E7EB 250deg
+
+);
+
+}
+
+.high-risk{
+
+background:conic-gradient(
+
+#EF4444 0deg,
+
+#EF4444 310deg,
+
+#E5E7EB 310deg
+
+);
+
+}
+
+.risk-inner{
+
+width:205px;
+
+height:205px;
+
+background:white;
+
+border-radius:50%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.risk-inner h1{
+
+font-size:52px;
+
+font-weight:700;
+
+margin:0;
+
+}
+
+.risk-inner small{
+
+font-size:16px;
+
+font-weight:600;
+
+letter-spacing:1px;
+
+color:#64748B;
+
+}
+
+@keyframes zoomIn{
+
+0%{
+
+transform:scale(.3);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/*======================================
+Applicant Summary
+======================================*/
+
+.dashboard-card{
+
+margin-top:20px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+background:white;
+
+}
+
+.dashboard-card .card-header{
+
+background:#0F172A;
+
+color:white;
+
+padding:18px;
+
+}
+
+.dashboard-card .card-body{
+
+padding:35px;
+
+}
+
+.dashboard-card h3{
+
+font-weight:700;
+
+color:#2563EB;
+
+margin-top:8px;
+
+}
+
+.dashboard-card h6{
+
+font-size:15px;
+
+}
+/*==================================
+SHAP BOXES
+==================================*/
+
+.feature-box{
+
+background:#F8FAFC;
+
+padding:18px;
+
+border-radius:14px;
+
+font-size:16px;
+
+box-shadow:0 4px 12px rgba(0,0,0,.06);
+
+transition:.3s;
+
+}
+
+.feature-box:hover{
+
+transform:translateY(-5px);
+
+}
+
+.feature-arrow{
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#2563EB;
+
+margin-right:10px;
+
+}

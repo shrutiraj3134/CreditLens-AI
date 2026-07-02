@@ -1,0 +1,305 @@
+{% extends "base.html" %}
+
+{% block title %}
+Credit Assessment
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <!-- Page Header -->
+
+    <div class="text-center mb-5">
+
+        <h1 class="fw-bold">
+
+            Credit Risk Assessment
+
+        </h1>
+
+        <p class="text-muted">
+
+            Enter the applicant's financial and credit information to assess default risk.
+
+        </p>
+
+    </div>
+
+    <form action="/predict" method="POST" id="predictionForm">
+
+        <!-- PERSONAL INFORMATION -->
+
+        <div class="card dashboard-card mb-4">
+
+            <div class="card-header">
+
+                <h4>
+
+                    <i class="bi bi-person-circle"></i>
+
+                    Applicant Information
+
+                </h4>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Age
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="age"
+                            placeholder="Enter Age"
+                            min="18"
+                            max="100"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Number of Dependents
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberOfDependents"
+                            placeholder="0"
+                            min="0"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FINANCIAL INFORMATION -->
+
+        <div class="card dashboard-card mb-4">
+
+            <div class="card-header">
+
+                <h4>
+
+                    <i class="bi bi-bank"></i>
+
+                    Financial Information
+
+                </h4>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Monthly Income ($)
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="MonthlyIncome"
+                            placeholder="5000"
+                            min="0"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Debt Ratio
+
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.01"
+                            class="form-control"
+                            name="DebtRatio"
+                            placeholder="0.45"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Credit Utilization
+
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.01"
+                            class="form-control"
+                            name="RevolvingUtilizationOfUnsecuredLines"
+                            placeholder="0.35"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+
+                        <label>
+
+                            Open Credit Lines
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberOfOpenCreditLinesAndLoans"
+                            placeholder="5"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-12">
+
+                        <label>
+
+                            Real Estate Loans
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberRealEstateLoansOrLines"
+                            placeholder="1"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CREDIT HISTORY -->
+
+        <div class="card dashboard-card mb-5">
+
+            <div class="card-header">
+
+                <h4>
+
+                    <i class="bi bi-graph-up-arrow"></i>
+
+                    Credit History
+
+                </h4>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="row">
+
+                    <div class="col-md-4 mb-4">
+
+                        <label>
+
+                            30-59 Days Late
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberOfTime30-59DaysPastDueNotWorse"
+                            placeholder="0"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <label>
+
+                            60-89 Days Late
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberOfTime60-89DaysPastDueNotWorse"
+                            placeholder="0"
+                            required>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <label>
+
+                            90+ Days Late
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="NumberOfTimes90DaysLate"
+                            placeholder="0"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="text-center">
+
+            <button
+                class="btn btn-primary btn-lg px-5"
+                id="predictBtn">
+
+                <i class="bi bi-search"></i>
+
+                Analyze Credit Risk
+
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}
