@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: creditlens-ai
+    env: python
+    plan: free
+
+    buildCommand: pip install -r requirements.txt
+
+    startCommand: gunicorn --chdir app app:app
