@@ -1,3 +1,4 @@
+
 # 💳 CreditLens AI
 ### AI-Powered Credit Risk Prediction System
 
@@ -272,3 +273,6 @@ https://github.com/shrutiraj3134
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 (Enhanced readme with project documentation)
+=======
+
+ 5083e19ab8ae50aaf216916e7ddf26949aada574
